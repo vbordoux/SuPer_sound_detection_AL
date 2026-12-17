@@ -1,3 +1,11 @@
+Code used to analyse data from Saba project
+
+agile_modeling_training.ipynb : training classifier for detection of grouper sounds
+SPL_plots: compute the SPL level per file and plot them
+dataframe_exploration: notebook used to explore the dataframe of detections and plot the result presentend in the report
+
+
+
 Code used for the experiments of the manuscript "Rapid Fish Sound Detection Using Human-in-The-Loop Active Learning" Bordoux et al. 2025
 Preprint available here: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5403106
 
